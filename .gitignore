@@ -1,0 +1,23 @@
+# Modèle Vosk
+vosk-model-en-us-0.22-lgraph/
+
+# Datasets audio
+dataset/
+
+# Cache des transcriptions
+transcriptions.json
+
+# Environnements Python
+venv/
+.venv/
+env/
+
+# Fichiers temporaires
+__pycache__/
+*.pyc
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.wav
+*.m4a
