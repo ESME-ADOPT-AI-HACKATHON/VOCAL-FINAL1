@@ -21,3 +21,7 @@ __pycache__/
 .ipynb_checkpoints/
 *.wav
 *.m4a
+
+# Fichiers système et sauvegardes Jupyter
+.DS_Store
+.ipynb_checkpoints/
